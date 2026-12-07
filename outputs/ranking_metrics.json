@@ -1,0 +1,70 @@
+{
+  "n_train": 135329,
+  "n_test": 33833,
+  "n_sessions_test": 2202,
+  "test_click_rate": 0.3725,
+  "models": {
+    "random": {
+      "auc": 0.4963,
+      "ndcg10": 0.4707,
+      "hit10": 0.985
+    },
+    "popularity": {
+      "auc": 0.5435,
+      "ndcg10": 0.5014,
+      "hit10": 0.9896
+    },
+    "affinity": {
+      "auc": 0.623,
+      "ndcg10": 0.5124,
+      "hit10": 0.9923
+    },
+    "gbdt": {
+      "auc": 0.6546,
+      "ndcg10": 0.5895,
+      "hit10": 0.995
+    }
+  },
+  "top_features": [
+    {
+      "feature": "user_cat_ctr",
+      "importance": 0.3122
+    },
+    {
+      "feature": "user_cat_view_cnt",
+      "importance": 0.0954
+    },
+    {
+      "feature": "user_view_cnt",
+      "importance": 0.0953
+    },
+    {
+      "feature": "user_click_cnt",
+      "importance": 0.0805
+    },
+    {
+      "feature": "price_gap",
+      "importance": 0.0672
+    },
+    {
+      "feature": "item_ctr",
+      "importance": 0.0648
+    },
+    {
+      "feature": "user_avg_click_price",
+      "importance": 0.0503
+    },
+    {
+      "feature": "item_price",
+      "importance": 0.0392
+    },
+    {
+      "feature": "item_view_cnt",
+      "importance": 0.039
+    },
+    {
+      "feature": "user_ctr",
+      "importance": 0.0302
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "true_ate": 0.1,
+  "n": 30000,
+  "confounder_balance": {
+    "mean_x_treated": 0.661,
+    "mean_x_control": 0.4332,
+    "mean_x_matched_control": 0.1658
+  },
+  "estimates": {
+    "naive": 0.127015,
+    "regression_adjustment": 0.09956,
+    "psm": 0.099716,
+    "ipw": 0.098974
+  },
+  "bias": {
+    "naive": 0.027015,
+    "regression_adjustment": -0.00044,
+    "psm": -0.000284,
+    "ipw": -0.001026
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "n_per_group": 20000,
+  "control_rate": 0.09955,
+  "treatment_rate": 0.11915,
+  "lift_pp": 1.96,
+  "relative_lift": 0.196,
+  "z_stat": 6.2805,
+  "p_value": 0.0,
+  "ci_95": [
+    0.013483,
+    0.025717
+  ],
+  "significant_at_0.05": true,
+  "min_sample_per_group": 3838.1,
+  "achieved_power": 1.0,
+  "true_lift_pp": 1.9999999999999991
+}
